@@ -1,0 +1,22 @@
+{
+  "name": "nailpaint",
+  "version": "1.0.0",
+  "description": "nailpaint color, nailpant brand",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nailpaint",
+    "branded",
+    "nailpaint",
+    "sasta",
+    "nailpaint",
+    "expensive"
+  ],
+  "author": "ck",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
